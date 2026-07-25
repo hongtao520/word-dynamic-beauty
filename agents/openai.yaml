@@ -1,0 +1,4 @@
+interface:
+  display_name: "Word Dynamic Beauty"
+  short_description: "生成复古植物文字尾帧图片和五秒即梦万物生长视频提示词"
+  default_prompt: "使用 $word-dynamic-beauty 为“几十年前的伏笔”生成万物生长效果的文字图片和5秒即梦图生视频提示词。"
